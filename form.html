@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Formulir Biodata</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="form.css" />
+</head>
+<body>
+
+  <header>
+    <div class="navbar">
+      <h1>🌐 My Website</h1>
+      <nav>
+        <a href="index.html">Home</a>
+        <a href="form.html">Biodata</a>
+        <a href="about_me.html">Tentang Saya</a>
+        <a href="hobi.html">Hobi</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="form-wrapper">
+    <form>
+      <fieldset>
+        <legend>📋 Formulir Biodata Diri</legend>
+
+        <div class="form-group">
+          <label for="nama">Nama Lengkap:</label>
+          <input type="text" id="nama" name="nama" placeholder="Masukkan nama lengkap Anda" required />
+        </div>
+
+        <div class="form-group">
+          <label for="nim">NIM:</label>
+          <input type="text" id="nim" name="nim" placeholder="Masukkan NIM Anda" required />
+        </div>
+
+        <div class="form-group">
+          <label for="email">Email:</label>
+          <input type="text" id="email" name="email" placeholder="contoh@email.com" />
+        </div>
+
+        <div class="form-group">
+          <label for="alamat">Alamat:</label>
+          <input type="text" id="alamat" name="alamat" placeholder="Masukkan alamat Anda" />
+        </div>
+
+        <div class="form-group">
+          <label for="pass">Password:</label>
+          <input type="password" id="pass" name="pass" placeholder="Buat password" />
+        </div>
+
+        <div class="form-group">
+          <label>Jenis Kelamin:</label>
+          <div class="radio-group">
+            <input type="radio" id="laki" name="jk" value="laki-laki" checked />
+            <label for="laki">Laki-laki</label>
+            <input type="radio" id="perempuan" name="jk" value="perempuan" />
+            <label for="perempuan">Perempuan</label>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label>Bahasa Pemrograman yang Dikuasai:</label>
+          <div class="checkbox-group">
+            <input type="checkbox" id="web" name="web" value="web" />
+            <label for="web">Web</label>
+            <input type="checkbox" id="mobile" name="mobile" value="mobile" />
+            <label for="mobile">Mobile</label>
+            <input type="checkbox" id="desktop" name="desktop" value="desktop" />
+            <label for="desktop">Desktop</label>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="kota">Kota Asal:</label>
+          <select id="kota" name="kota">
+            <option value="">-- Pilih Kota --</option>
+            <option value="yogyakarta">Yogyakarta</option>
+            <option value="semarang">Semarang</option>
+            <option value="bandung">Bandung</option>
+            <option value="jakarta">Jakarta</option>
+            <option value="surabaya">Surabaya</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="pesan">Apa yang Membuat Anda Memilih Jurusan Ini?</label>
+          <textarea id="pesan" name="pesan" rows="4" cols="60" placeholder="Tulis jawaban Anda di sini..."></textarea>
+        </div>
+
+        <div class="form-group">
+          <input type="submit" value="Submit" class="submit-btn" />
+        </div>
+
+      </fieldset>
+    </form>
+
+    <a href="index.html" class="back-btn">← Kembali ke Home</a>
+  </main>
+
+  <footer>
+    <p>&copy; 2024 My Website – Praktikum PDW</p>
+  </footer>
+
+</body>
+</html>
