@@ -39,3 +39,4 @@ FORMS_AND_LINKS/
 ## 📌 Catatan
 
 Sesuaikan data seperti **Nama**, **NIM**, dan **informasi pribadi** lainnya di setiap file HTML sebelum disubmit.
+# Praktikum-7-HTML-Forms-dan-Links_234
